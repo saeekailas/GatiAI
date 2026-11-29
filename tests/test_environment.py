@@ -1,7 +1,6 @@
 from environment import SupplyChainEnv
 from models import ActionType, SCAction
 
-
 def test_environment_reset_and_state():
     env = SupplyChainEnv(task_id="task1", seed=42)
     obs = env.reset(seed=42)
