@@ -10,7 +10,7 @@ from models import (
     SCAction, SCObservation, SCState, EpisodeResult,
     ActionType, DisruptionType
 )
-from scenarios import get_scenario
+from scenarios import get_scenariO
 from graders import get_grader
 
 
