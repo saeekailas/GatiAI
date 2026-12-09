@@ -10,7 +10,6 @@ from models import SCAction, ActionType, EpisodeResult
 
 class BaseGrader:
     """All graders inherit from this. Returns reward 0.0–1.0."""
-
     def grade(
         self,
         actions:       List[SCAction],
