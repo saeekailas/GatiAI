@@ -7,7 +7,6 @@ from enum import Enum
 from typing import Any, Dict, List, Optional
 from pydantic import BaseModel, Field
 
-
 # ─── Enums ────────────────────────────────────────────────────────────────────
 
 class DisruptionType(str, Enum):
