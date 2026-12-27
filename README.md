@@ -4,7 +4,6 @@
 
 Built for the **Meta/HuggingFace OpenEnv Hackathon 2026** | Statement 2: Package using OpenEnv for automated evaluation.
 ---
-
 ## What This Solves
 
 India spends **14–16% of GDP on logistics** vs 8–10% in developed countries. When disruptions hit — supplier failures, port congestion, multi-vendor crises — most companies still respond via phone calls and spreadsheets. Response time: days. Should be: minutes.
