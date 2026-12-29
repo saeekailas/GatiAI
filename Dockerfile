@@ -5,7 +5,6 @@ WORKDIR /app
 # Copy dependency files
 COPY pyproject.toml . 
 COPY requirements.txt .
-
 # Install dependencies using uv
 RUN uv pip install --system --no-cache -r requirements.txt
 # Copy source codE
