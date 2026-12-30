@@ -5,7 +5,6 @@
 Built for the **Meta/HuggingFace OpenEnv Hackathon 2026** | Statement 2: Package using OpenEnv for automated evaluation.
 ---
 ## What This Solves
-
 India spends **14–16% of GDP on logistics** vs 8–10% in developed countries. When disruptions hit — supplier failures, port congestion, multi-vendor crises — most companies still respond via phone calls and spreadsheets. Response time: days. Should be: minutes.
 
 This environment trains AI agents to reason through supply chain crises: assess the situation, request missing information, evaluate cost/speed/risk trade-offs, and take the optimal action — automatically.
